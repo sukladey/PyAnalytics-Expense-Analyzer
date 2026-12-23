@@ -13,7 +13,23 @@ A Python command-line expense analyzer that reads CSV expense records and genera
 - Category-wise expense summaries
 - Identify the biggest expense
 - Interactive terminal menu
-- Formatted reports using f-strings
+- Formatted reports using f-strings 
+
+
+## Application Screenshots
+
+### 1. Expense Analyzer Menu and All Expenses
+
+![Expense Analyzer](screenshots/expense-menu.png)
+
+### 2. Category-wise Expense Summary
+
+![Category Summary](screenshots/category-summary.png)
+
+### 3. Biggest Expense
+
+![Biggest Expense](screenshots/biggest-expense.png)
+
 
 ## Project Structure
 
